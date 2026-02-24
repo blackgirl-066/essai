@@ -1,0 +1,47 @@
+body{
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.calculator{
+    background-color: black;
+    border-radius: 10px;
+    width:100px;
+    height: 80px;
+    justify-content: center;
+    
+}
+
+h3{
+    color: white;
+    border-radius: 15px;
+    margin-top: 5px;
+    background-color: rgb(182, 122, 122);
+}
+.box{
+    width: 80px;
+    height: 50px;
+    background-color: grey;
+
+}
+
+    
+
+.premiers-elements{
+    background-color: grey;
+    color: black;
+    align-items: center;
+}
+.operateurs{
+    background-color: rgb(255, 102, 0);
+    color: white;
+    align-items: center;
+     
+}
+.chiffres{
+    background-color: black;
+    color: white;
+    align-items: center;
+}
